@@ -6,10 +6,9 @@ buffer_read_page:
 buffer_write_page: 둘다 LRU 방식의 의거하여 레코드의 입출력을 도와줌
 
 typedef struct buffer {
-	//union {
-	page_t* frame;
-		//header_page_t * head_frame; //페이지
-	//};
+	
+       page_t* frame;//페이지
+	
 	int table_id; //테이블아이디
 	int page_num; // 페이지 넘버
 	int is_dirty; // dirty 상태인지(버퍼와 디스크의 레코드값이 다른상태)
