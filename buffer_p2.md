@@ -17,6 +17,7 @@ typedef struct buffer {
 }buffer;
 
 typedef struct buf_frame {
+
 	vector <buffer*> buf; 
 	header_page_t * header[11];
 	int size; // 버퍼의 크기
